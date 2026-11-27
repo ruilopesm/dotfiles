@@ -5,6 +5,7 @@ return function(vars)
         hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
         hl.exec_cmd("systemctl --user import-environment QT_QPA_PLATFORMTHEME")
         hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
+        hl.exec_cmd("gsettings set org.gnome.desktop.interface color-scheme prefer-dark")
 
         hl.exec_cmd("hyprctl setcursor Vimix-cursors 24")
         hl.exec_cmd("dunst")
